@@ -1,0 +1,49 @@
+{
+  "entities": {
+    "users": {
+      "title": "User Profiles",
+      "description": "Steam authenticated CS 1.6 player profiles with ELO stats",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "username": { "type": "string" },
+        "steamId": { "type": "string" },
+        "steamAvatar": { "type": "string" },
+        "steamProfileUrl": { "type": "string" },
+        "elo": { "type": "number" },
+        "level": { "type": "number" },
+        "matchesPlayed": { "type": "number" },
+        "wins": { "type": "number" },
+        "losses": { "type": "number font" },
+        "winRate": { "type": "number" },
+        "kdRatio": { "type": "number" },
+        "hsPct": { "type": "number" },
+        "hltvRating": { "type": "number" },
+        "coins": { "type": "number" },
+        "seasonPassLevel": { "type": "number" },
+        "isPro": { "type": "boolean" },
+        "avatarUrl": { "type": "string" },
+        "flag": { "type": "string font" }
+      },
+      "required": ["id", "username", "steamId"]
+    },
+    "matches": {
+      "title": "Completed Matches",
+      "description": "Completed match history records",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "mapName": { "type": "string" },
+        "result": { "type": "string" },
+        "scoreline": { "type": "string" },
+        "userTeamScore": { "type": "number" },
+        "opponentTeamScore": { "type": "number" },
+        "opponentTeamName": { "type": "string" },
+        "date": { "type": "string" },
+        "eloChange": { "type": "number" }
+      },
+      "required": ["id", "mapName", "result"]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "CS16 FACEIT PRO",
+  "description": "The world's most advanced competitive platform for Counter-Strike 1.6 featuring Matchmaking, HLTV Analytics, Dynamic ELO System, AI Coaching & Anti-Cheat, Tournaments, and Live Server Allocation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
